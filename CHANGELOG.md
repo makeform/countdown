@@ -1,5 +1,10 @@
 # Change Logs
 
+## v1.0.6
+
+ - upgrade dependencies
+
+
 ## v1.0.5
 
  - tweak `closed` translation
